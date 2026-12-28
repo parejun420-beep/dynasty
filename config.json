@@ -1,0 +1,39 @@
+{
+  "brandName": "DYNASTY CITY",
+  "rulesTitle": "DYNASTY CITY | SERVER RULES",
+  "staffRoleId": "PUT_STAFF_ROLE_ID_HERE",
+  "ticketCategoryId": "PUT_TICKET_CATEGORY_ID_HERE",
+  "applicationLogChannelId": "PUT_APPLICATION_LOG_CHANNEL_ID_HERE",
+  "rules": [
+    {
+      "title": "RULES 1 — RESPECT",
+      "body": "Be respectful to all players and staff. Harassment, hate speech, bullying, and discrimination are not allowed."
+    },
+    {
+      "title": "RULES 2 — ROLEPLAY",
+      "body": "Stay in character during roleplay. Do not ruin scenes, force actions on others, or use information your character did not learn in-game."
+    },
+    {
+      "title": "RULES 3 — CHEATING",
+      "body": "Exploits, cheats, unauthorized scripts, and abuse of bugs are prohibited. Report bugs to staff."
+    },
+    {
+      "title": "RULES 4 — SAFE ZONES",
+      "body": "Follow safe-zone rules and respect active roleplay scenes. Do not randomly attack or disrupt other players."
+    },
+    {
+      "title": "RULES 5 — STAFF & REPORTS",
+      "body": "Follow reasonable staff instructions. Submit evidence and explain reports calmly. Do not spam tickets or false reports."
+    }
+  ],
+  "colors": {
+    "primary": 15288987,
+    "dark": 2368552
+  },
+  "application": {
+    "title": "DYNASTY CITY WHITELIST",
+    "description": "Choose your application type below.",
+    "withVoucherDescription": "Apply with someone who can vouch for you.\\nFaster review · Up to 3 vouchers",
+    "noVoucherDescription": "Apply without a voucher through a staff interview.\\nInterview required · Staff-assisted review"
+  }
+}

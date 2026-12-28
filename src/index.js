@@ -58,7 +58,7 @@ function applicationModal(type) {
     .setTitle(hasVoucher ? 'Whitelist — With Voucher' : 'Whitelist — No Voucher');
 
   const fields = [
-    ['roblox', 'Roblox username', 'Your Roblox username', TextInputStyle.Short],
+    ['citizenid', 'Citizen ID', 'Your Citizen ID (e.g. citizen:1234)', TextInputStyle.Short],
     ['age', 'Your age', 'Enter your age', TextInputStyle.Short],
     ['timezone', 'Timezone', 'Example: GMT+8', TextInputStyle.Short],
     ['experience', 'Roleplay experience', 'Tell us about your RP experience', TextInputStyle.Paragraph],
@@ -102,7 +102,7 @@ async function createApplicationTicket(interaction, type, answers) {
     .setTitle('New Whitelist Application')
     .setDescription(`Applicant: ${interaction.user} (${interaction.user.tag})\\nType: **${type === 'voucher' ? 'With Voucher' : 'No Voucher — Interview Required'}**`)
     .addFields(
-      { name: 'Roblox username', value: answers.roblox || '—', inline: true },
+      { name: 'Citizen ID', value: answers.citizenid || '—', inline: true },
       { name: 'Age', value: answers.age || '—', inline: true },
       { name: 'Timezone', value: answers.timezone || '—', inline: true },
       { name: 'Roleplay experience', value: answers.experience || '—' },
@@ -175,7 +175,7 @@ client.on('interactionCreate', async interaction => {
       await interaction.deferReply({ ephemeral: true });
       const type = interaction.customId.split(':')[1];
       const answers = {
-        roblox: interaction.fields.getTextInputValue('roblox'),
+        citizenid: interaction.fields.getTextInputValue('citizenid'),
         age: interaction.fields.getTextInputValue('age'),
         timezone: interaction.fields.getTextInputValue('timezone'),
         experience: interaction.fields.getTextInputValue('experience'),
